@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:57:16Z",
+  "updated": "2026-12-08T15:19:42Z",
   "year": 2026,
   "count": 1048,
   "items": [
@@ -3454,6 +3454,26 @@
       "end": "2026-05-10"
     },
     {
+      "name": "Tumakuru ITF Women's W35",
+      "loc": "Tumkur",
+      "country": "IND",
+      "cat": "ITF",
+      "tier": "W35",
+      "surf": "Hard",
+      "start": "2026-05-04",
+      "end": "2026-05-10"
+    },
+    {
+      "name": "ITF W35 PLATJA D'ARO 365",
+      "loc": "Castell d'aro, Platja d'Aro i S'Agaró",
+      "country": "ESP",
+      "cat": "ITF",
+      "tier": "W35",
+      "surf": "Clay",
+      "start": "2026-05-04",
+      "end": "2026-05-10"
+    },
+    {
       "name": "3D Payments Cup at ONE Tennis Academy",
       "loc": "Boca Raton",
       "country": "USA",
@@ -3464,12 +3484,12 @@
       "end": "2026-05-10"
     },
     {
-      "name": "Tumakuru ITF Women's W35",
-      "loc": "Tumkur",
-      "country": "IND",
+      "name": "W35 Santa Margherita di Pula",
+      "loc": "Santa Margherita di Pula",
+      "country": "ITA",
       "cat": "ITF",
       "tier": "W35",
-      "surf": "Hard",
+      "surf": "Clay",
       "start": "2026-05-04",
       "end": "2026-05-10"
     },
@@ -3494,26 +3514,6 @@
       "end": "2026-05-10"
     },
     {
-      "name": "ITF W35 PLATJA D'ARO 365",
-      "loc": "Castell d'aro, Platja d'Aro i S'Agaró",
-      "country": "ESP",
-      "cat": "ITF",
-      "tier": "W35",
-      "surf": "Clay",
-      "start": "2026-05-04",
-      "end": "2026-05-10"
-    },
-    {
-      "name": "W35 Santa Margherita di Pula",
-      "loc": "Santa Margherita di Pula",
-      "country": "ITA",
-      "cat": "ITF",
-      "tier": "W35",
-      "surf": "Clay",
-      "start": "2026-05-04",
-      "end": "2026-05-10"
-    },
-    {
       "name": "W15 Mbombela",
       "loc": "Mbombela",
       "country": "RSA",
@@ -3524,9 +3524,9 @@
       "end": "2026-05-10"
     },
     {
-      "name": "Egypt 4 Somabay Women's Future",
-      "loc": "Hurghada",
-      "country": "EGY",
+      "name": "ITF Women's World Tennis Tour (2)",
+      "loc": "Nakhon Pathom",
+      "country": "THA",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
@@ -3544,9 +3544,19 @@
       "end": "2026-05-10"
     },
     {
-      "name": "ITF Women's World Tennis Tour (2)",
-      "loc": "Nakhon Pathom",
-      "country": "THA",
+      "name": " PLAYER ZONE TENNIS ACADEMY OPEN - MEMORIJAL DRAGANA SAVICA",
+      "loc": "BEOGRAD",
+      "country": "SRB",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-05-04",
+      "end": "2026-05-10"
+    },
+    {
+      "name": "Egypt 4 Somabay Women's Future",
+      "loc": "Hurghada",
+      "country": "EGY",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
@@ -3557,16 +3567,6 @@
       "name": "ITF15 Reichstett - Road to WTA 500 Strasbourg",
       "loc": "Reichstett",
       "country": "FRA",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-05-04",
-      "end": "2026-05-10"
-    },
-    {
-      "name": " PLAYER ZONE TENNIS ACADEMY OPEN - MEMORIJAL DRAGANA SAVICA",
-      "loc": "BEOGRAD",
-      "country": "SRB",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Clay",
@@ -3734,16 +3734,6 @@
       "end": "2026-05-16"
     },
     {
-      "name": "Kurume",
-      "loc": "KURUME",
-      "country": "JPN",
-      "cat": "ITF",
-      "tier": "W75",
-      "surf": "Carpet",
-      "start": "2026-05-11",
-      "end": "2026-05-17"
-    },
-    {
       "name": " ITF WTT W75 \" Empire Tennis Academy Open 2026\"",
       "loc": "Trnava",
       "country": "SVK",
@@ -3759,6 +3749,36 @@
       "country": "CRO",
       "cat": "ITF",
       "tier": "W75",
+      "surf": "Clay",
+      "start": "2026-05-11",
+      "end": "2026-05-17"
+    },
+    {
+      "name": "Kurume",
+      "loc": "KURUME",
+      "country": "JPN",
+      "cat": "ITF",
+      "tier": "W75",
+      "surf": "Carpet",
+      "start": "2026-05-11",
+      "end": "2026-05-17"
+    },
+    {
+      "name": "Troon Pro Women's Open",
+      "loc": "Bethany Beach, DE",
+      "country": "USA",
+      "cat": "ITF",
+      "tier": "W35",
+      "surf": "Clay",
+      "start": "2026-05-11",
+      "end": "2026-05-17"
+    },
+    {
+      "name": "W35 Båstad ",
+      "loc": "Båstad",
+      "country": "SWE",
+      "cat": "ITF",
+      "tier": "W35",
       "surf": "Clay",
       "start": "2026-05-11",
       "end": "2026-05-17"
@@ -3794,22 +3814,32 @@
       "end": "2026-05-17"
     },
     {
-      "name": "Troon Pro Women's Open",
-      "loc": "Bethany Beach, DE",
-      "country": "USA",
+      "name": "W15 CONCHITA MARTINEZ",
+      "loc": "MONZON",
+      "country": "ESP",
       "cat": "ITF",
-      "tier": "W35",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-05-11",
+      "end": "2026-05-17"
+    },
+    {
+      "name": "W15 Kursumlijska Banja ",
+      "loc": "Kursumlijska Banja ",
+      "country": "SRB",
+      "cat": "ITF",
+      "tier": "W15",
       "surf": "Clay",
       "start": "2026-05-11",
       "end": "2026-05-17"
     },
     {
-      "name": "W35 Båstad ",
-      "loc": "Båstad",
-      "country": "SWE",
+      "name": "Jin An Open 2026",
+      "loc": "Luan",
+      "country": "CHN",
       "cat": "ITF",
-      "tier": "W35",
-      "surf": "Clay",
+      "tier": "W15",
+      "surf": "Hard",
       "start": "2026-05-11",
       "end": "2026-05-17"
     },
@@ -3824,9 +3854,19 @@
       "end": "2026-05-16"
     },
     {
-      "name": "W15 GABORONE",
-      "loc": "Gaborone",
-      "country": "BOT",
+      "name": "Tiriac Foundation Trophy",
+      "loc": "Bucharest",
+      "country": "ROU",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-05-11",
+      "end": "2026-05-17"
+    },
+    {
+      "name": "W15 Toyama Daito Kentaku Open Week 1",
+      "loc": "Toyama",
+      "country": "JPN",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
@@ -3844,52 +3884,12 @@
       "end": "2026-05-17"
     },
     {
-      "name": "Jin An Open 2026",
-      "loc": "Luan",
-      "country": "CHN",
+      "name": "W15 GABORONE",
+      "loc": "Gaborone",
+      "country": "BOT",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
-      "start": "2026-05-11",
-      "end": "2026-05-17"
-    },
-    {
-      "name": "W15 Toyama Daito Kentaku Open Week 1",
-      "loc": "Toyama",
-      "country": "JPN",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
-      "start": "2026-05-11",
-      "end": "2026-05-17"
-    },
-    {
-      "name": "Tiriac Foundation Trophy",
-      "loc": "Bucharest",
-      "country": "ROU",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-05-11",
-      "end": "2026-05-17"
-    },
-    {
-      "name": "W15 CONCHITA MARTINEZ",
-      "loc": "MONZON",
-      "country": "ESP",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
-      "start": "2026-05-11",
-      "end": "2026-05-17"
-    },
-    {
-      "name": "W15 Kursumlijska Banja ",
-      "loc": "Kursumlijska Banja ",
-      "country": "SRB",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
       "start": "2026-05-11",
       "end": "2026-05-17"
     },
@@ -4134,6 +4134,16 @@
       "end": "2026-05-23"
     },
     {
+      "name": "Bluesun Bol Open ",
+      "loc": "Bol",
+      "country": "CRO",
+      "cat": "ITF",
+      "tier": "W35",
+      "surf": "Clay",
+      "start": "2026-05-18",
+      "end": "2026-05-24"
+    },
+    {
       "name": "2026 ITF Changwon International Women's Tennis Tour",
       "loc": "Changwon",
       "country": "KOR",
@@ -4154,11 +4164,31 @@
       "end": "2026-05-24"
     },
     {
-      "name": "Bluesun Bol Open ",
-      "loc": "Bol",
-      "country": "CRO",
+      "name": "W15 Toyama Daito Kentaku Open Week 2",
+      "loc": "Toyama",
+      "country": "JPN",
       "cat": "ITF",
-      "tier": "W35",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-05-18",
+      "end": "2026-05-24"
+    },
+    {
+      "name": "W15 Grado",
+      "loc": "Grado",
+      "country": "ITA",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-05-18",
+      "end": "2026-05-24"
+    },
+    {
+      "name": "Tsaghkadzor Spring Cup",
+      "loc": "Tsaghkadzor",
+      "country": "ARM",
+      "cat": "ITF",
+      "tier": "W15",
       "surf": "Clay",
       "start": "2026-05-18",
       "end": "2026-05-24"
@@ -4194,19 +4224,9 @@
       "end": "2026-05-24"
     },
     {
-      "name": "W15 Grado",
-      "loc": "Grado",
-      "country": "ITA",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-05-18",
-      "end": "2026-05-24"
-    },
-    {
-      "name": "W15 Toyama Daito Kentaku Open Week 2",
-      "loc": "Toyama",
-      "country": "JPN",
+      "name": "W15 Kayseri",
+      "loc": "Kayseri",
+      "country": "TUR",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
@@ -4217,26 +4237,6 @@
       "name": "W15 GABORONE",
       "loc": "Gaborone",
       "country": "BOT",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
-      "start": "2026-05-18",
-      "end": "2026-05-24"
-    },
-    {
-      "name": "Tsaghkadzor Spring Cup",
-      "loc": "Tsaghkadzor",
-      "country": "ARM",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-05-18",
-      "end": "2026-05-24"
-    },
-    {
-      "name": "W15 Kayseri",
-      "loc": "Kayseri",
-      "country": "TUR",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
@@ -4394,9 +4394,9 @@
       "end": "2026-05-31"
     },
     {
-      "name": "W75 Kursumlijska Banja ",
-      "loc": "Kursumlijska Banja ",
-      "country": "SRB",
+      "name": "W75 Zaragoza",
+      "loc": "Zaragoza",
+      "country": "ESP",
       "cat": "ITF",
       "tier": "W75",
       "surf": "Clay",
@@ -4404,9 +4404,9 @@
       "end": "2026-05-31"
     },
     {
-      "name": "W75 Zaragoza",
-      "loc": "Zaragoza",
-      "country": "ESP",
+      "name": "W75 Kursumlijska Banja ",
+      "loc": "Kursumlijska Banja ",
+      "country": "SRB",
       "cat": "ITF",
       "tier": "W75",
       "surf": "Clay",
@@ -4434,16 +4434,6 @@
       "end": "2026-05-31"
     },
     {
-      "name": "W15 Fukui  Daito Kentaku Open",
-      "loc": "Fukui",
-      "country": "JPN",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
-      "start": "2026-05-25",
-      "end": "2026-05-31"
-    },
-    {
       "name": "W15 Kayseri",
       "loc": "Kayseri",
       "country": "TUR",
@@ -4464,6 +4454,26 @@
       "end": "2026-05-31"
     },
     {
+      "name": "W15 Lakewood, CA",
+      "loc": "Lakewood, CA",
+      "country": "USA",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-05-25",
+      "end": "2026-05-31"
+    },
+    {
+      "name": "W15 Fukui  Daito Kentaku Open",
+      "loc": "Fukui",
+      "country": "JPN",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-05-25",
+      "end": "2026-05-31"
+    },
+    {
       "name": "Magic Hotel Tours by FTT\t",
       "loc": "Monastir",
       "country": "TUN",
@@ -4480,16 +4490,6 @@
       "cat": "ITF",
       "tier": "W15",
       "surf": "Clay",
-      "start": "2026-05-25",
-      "end": "2026-05-31"
-    },
-    {
-      "name": "W15 Lakewood, CA",
-      "loc": "Lakewood, CA",
-      "country": "USA",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
       "start": "2026-05-25",
       "end": "2026-05-31"
     },
@@ -4664,46 +4664,6 @@
       "end": "2026-06-07"
     },
     {
-      "name": "Aberto de Brasília",
-      "loc": "Brasilia",
-      "country": "BRA",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
-      "start": "2026-06-01",
-      "end": "2026-06-07"
-    },
-    {
-      "name": "Magic Hotel Tours by FTT\t",
-      "loc": "Monastir",
-      "country": "TUN",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
-      "start": "2026-06-01",
-      "end": "2026-06-07"
-    },
-    {
-      "name": "Morocco Tennis Tour",
-      "loc": "Casablanca",
-      "country": "MAR",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-06-01",
-      "end": "2026-06-07"
-    },
-    {
-      "name": "Banja Luka Ladies Open",
-      "loc": "Banja Luka",
-      "country": "BIH",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-06-01",
-      "end": "2026-06-07"
-    },
-    {
       "name": "CIRCUITO INTERNACIONALES COMUNIDAD VALENCIANA ",
       "loc": "Ontinyent",
       "country": "ESP",
@@ -4744,6 +4704,26 @@
       "end": "2026-06-07"
     },
     {
+      "name": "Magic Hotel Tours by FTT\t",
+      "loc": "Monastir",
+      "country": "TUN",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-06-01",
+      "end": "2026-06-07"
+    },
+    {
+      "name": "Aberto de Brasília",
+      "loc": "Brasilia",
+      "country": "BRA",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-06-01",
+      "end": "2026-06-07"
+    },
+    {
       "name": "W15 Kayseri",
       "loc": "Kayseri",
       "country": "TUR",
@@ -4760,6 +4740,26 @@
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
+      "start": "2026-06-01",
+      "end": "2026-06-07"
+    },
+    {
+      "name": "Morocco Tennis Tour",
+      "loc": "Casablanca",
+      "country": "MAR",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-06-01",
+      "end": "2026-06-07"
+    },
+    {
+      "name": "Banja Luka Ladies Open",
+      "loc": "Banja Luka",
+      "country": "BIH",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
       "start": "2026-06-01",
       "end": "2026-06-07"
     },
@@ -4974,16 +4974,6 @@
       "end": "2026-06-14"
     },
     {
-      "name": "Nice LTC Open",
-      "loc": "Nice",
-      "country": "FRA",
-      "cat": "ITF",
-      "tier": "W35",
-      "surf": "Clay",
-      "start": "2026-06-08",
-      "end": "2026-06-14"
-    },
-    {
       "name": "W35 CUIABÁ",
       "loc": "Cuiabá",
       "country": "BRA",
@@ -5024,19 +5014,29 @@
       "end": "2026-06-14"
     },
     {
-      "name": "XI Torneo Internacional Femenino ITF 15,000$ Club de Tenis Chamartín",
-      "loc": "Madrid",
-      "country": "ESP",
+      "name": "Nice LTC Open",
+      "loc": "Nice",
+      "country": "FRA",
       "cat": "ITF",
-      "tier": "W15",
+      "tier": "W35",
       "surf": "Clay",
       "start": "2026-06-08",
       "end": "2026-06-14"
     },
     {
-      "name": "W15 Kursumlijska Banja ",
-      "loc": "KURSUMLIJSKA BANJA",
-      "country": "SRB",
+      "name": "W15 Kayseri",
+      "loc": "Kayseri",
+      "country": "TUR",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-06-08",
+      "end": "2026-06-14"
+    },
+    {
+      "name": "XI Torneo Internacional Femenino ITF 15,000$ Club de Tenis Chamartín",
+      "loc": "Madrid",
+      "country": "ESP",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Clay",
@@ -5054,9 +5054,9 @@
       "end": "2026-06-14"
     },
     {
-      "name": "W15 Kayseri",
-      "loc": "Kayseri",
-      "country": "TUR",
+      "name": "Magic Hotel Tours by FTT\t",
+      "loc": "Monastir",
+      "country": "TUN",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
@@ -5064,12 +5064,12 @@
       "end": "2026-06-14"
     },
     {
-      "name": "Magic Hotel Tours by FTT\t",
-      "loc": "Monastir",
-      "country": "TUN",
+      "name": "W15 Kursumlijska Banja ",
+      "loc": "KURSUMLIJSKA BANJA",
+      "country": "SRB",
       "cat": "ITF",
       "tier": "W15",
-      "surf": "Hard",
+      "surf": "Clay",
       "start": "2026-06-08",
       "end": "2026-06-14"
     },
@@ -5264,12 +5264,32 @@
       "end": "2026-06-21"
     },
     {
-      "name": "Morocco Tennis Tour",
-      "loc": "Mohammedia",
-      "country": "MAR",
+      "name": "W35 Zhengzhou",
+      "loc": "Zhengzhou",
+      "country": "CHN",
+      "cat": "ITF",
+      "tier": "W35",
+      "surf": "Hard",
+      "start": "2026-06-15",
+      "end": "2026-06-21"
+    },
+    {
+      "name": "W35 Bolszewo",
+      "loc": "Bolszewo",
+      "country": "POL",
       "cat": "ITF",
       "tier": "W35",
       "surf": "Clay",
+      "start": "2026-06-15",
+      "end": "2026-06-21"
+    },
+    {
+      "name": "Formosa Cup",
+      "loc": "Taipei",
+      "country": "TPE",
+      "cat": "ITF",
+      "tier": "W35",
+      "surf": "Hard",
       "start": "2026-06-15",
       "end": "2026-06-21"
     },
@@ -5304,42 +5324,12 @@
       "end": "2026-06-21"
     },
     {
-      "name": "W35 Zhengzhou",
-      "loc": "Zhengzhou",
-      "country": "CHN",
-      "cat": "ITF",
-      "tier": "W35",
-      "surf": "Hard",
-      "start": "2026-06-15",
-      "end": "2026-06-21"
-    },
-    {
-      "name": "W35 Bolszewo",
-      "loc": "Bolszewo",
-      "country": "POL",
+      "name": "Morocco Tennis Tour",
+      "loc": "Mohammedia",
+      "country": "MAR",
       "cat": "ITF",
       "tier": "W35",
       "surf": "Clay",
-      "start": "2026-06-15",
-      "end": "2026-06-21"
-    },
-    {
-      "name": "Formosa Cup",
-      "loc": "Taipei",
-      "country": "TPE",
-      "cat": "ITF",
-      "tier": "W35",
-      "surf": "Hard",
-      "start": "2026-06-15",
-      "end": "2026-06-21"
-    },
-    {
-      "name": "SoCal Pro Series Women's 15 - Irvine",
-      "loc": "Irvine, CA",
-      "country": "USA",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
       "start": "2026-06-15",
       "end": "2026-06-21"
     },
@@ -5354,42 +5344,12 @@
       "end": "2026-06-21"
     },
     {
-      "name": "W15 Kursumlijska Banja ",
-      "loc": "KURSUMLIJSKA BANJA",
-      "country": "SRB",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-06-15",
-      "end": "2026-06-21"
-    },
-    {
-      "name": "Irina Begu Trophy",
-      "loc": "Bucharest",
-      "country": "ROU",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-06-15",
-      "end": "2026-06-21"
-    },
-    {
-      "name": "Magic Hotel Tours by FTT\t",
-      "loc": "Monastir",
-      "country": "TUN",
+      "name": "SoCal Pro Series Women's 15 - Irvine",
+      "loc": "Irvine, CA",
+      "country": "USA",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
-      "start": "2026-06-15",
-      "end": "2026-06-21"
-    },
-    {
-      "name": "W15 Luque",
-      "loc": "Luque",
-      "country": "PAR",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
       "start": "2026-06-15",
       "end": "2026-06-21"
     },
@@ -5407,6 +5367,46 @@
       "name": "W15 Kayseri",
       "loc": "Kayseri",
       "country": "TUR",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-06-15",
+      "end": "2026-06-21"
+    },
+    {
+      "name": "Irina Begu Trophy",
+      "loc": "Bucharest",
+      "country": "ROU",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-06-15",
+      "end": "2026-06-21"
+    },
+    {
+      "name": "W15 Kursumlijska Banja ",
+      "loc": "KURSUMLIJSKA BANJA",
+      "country": "SRB",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-06-15",
+      "end": "2026-06-21"
+    },
+    {
+      "name": "W15 Luque",
+      "loc": "Luque",
+      "country": "PAR",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-06-15",
+      "end": "2026-06-21"
+    },
+    {
+      "name": "Magic Hotel Tours by FTT\t",
+      "loc": "Monastir",
+      "country": "TUN",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
@@ -5574,16 +5574,6 @@
       "end": "2026-06-28"
     },
     {
-      "name": "W50 PALMA DEL RÍO",
-      "loc": "PALMA DEL RÍO",
-      "country": "ESP",
-      "cat": "ITF",
-      "tier": "W50",
-      "surf": "Hard",
-      "start": "2026-06-22",
-      "end": "2026-06-28"
-    },
-    {
       "name": "ROKITKI PARK OPEN",
       "loc": "Gdansk",
       "country": "POL",
@@ -5594,19 +5584,19 @@
       "end": "2026-06-28"
     },
     {
-      "name": "Formosa Cup",
-      "loc": "Taipei",
-      "country": "TPE",
+      "name": "W50 PALMA DEL RÍO",
+      "loc": "PALMA DEL RÍO",
+      "country": "ESP",
       "cat": "ITF",
-      "tier": "W35",
+      "tier": "W50",
       "surf": "Hard",
       "start": "2026-06-22",
       "end": "2026-06-28"
     },
     {
-      "name": "Georgia's Rome Tennis Open",
-      "loc": "Rome, GA",
-      "country": "USA",
+      "name": "Formosa Cup",
+      "loc": "Taipei",
+      "country": "TPE",
       "cat": "ITF",
       "tier": "W35",
       "surf": "Hard",
@@ -5624,22 +5614,22 @@
       "end": "2026-06-28"
     },
     {
+      "name": "Georgia's Rome Tennis Open",
+      "loc": "Rome, GA",
+      "country": "USA",
+      "cat": "ITF",
+      "tier": "W35",
+      "surf": "Hard",
+      "start": "2026-06-22",
+      "end": "2026-06-28"
+    },
+    {
       "name": "ENGIE OPEN PERIGORD W35",
       "loc": "Perigueux",
       "country": "FRA",
       "cat": "ITF",
       "tier": "W35",
       "surf": "Clay",
-      "start": "2026-06-22",
-      "end": "2026-06-28"
-    },
-    {
-      "name": "W15 Sapporo 2 Daito Kentaku Open supported by Square Plus",
-      "loc": "Sapporo",
-      "country": "JPN",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
       "start": "2026-06-22",
       "end": "2026-06-28"
     },
@@ -5654,42 +5644,12 @@
       "end": "2026-06-28"
     },
     {
-      "name": "Magic Hotel Tours by FTT\t",
-      "loc": "Monastir",
-      "country": "TUN",
+      "name": "W15 Sapporo 2 Daito Kentaku Open supported by Square Plus",
+      "loc": "Sapporo",
+      "country": "JPN",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
-      "start": "2026-06-22",
-      "end": "2026-06-28"
-    },
-    {
-      "name": "2025 Ma'anshan Open",
-      "loc": "Maanshan",
-      "country": "CHN",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Hard",
-      "start": "2026-06-22",
-      "end": "2026-06-28"
-    },
-    {
-      "name": "W15 Asuncion",
-      "loc": "Asuncion",
-      "country": "PAR",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-06-22",
-      "end": "2026-06-28"
-    },
-    {
-      "name": "W15 Galati",
-      "loc": "Galati",
-      "country": "ROU",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
       "start": "2026-06-22",
       "end": "2026-06-28"
     },
@@ -5710,6 +5670,46 @@
       "cat": "ITF",
       "tier": "W15",
       "surf": "Clay",
+      "start": "2026-06-22",
+      "end": "2026-06-28"
+    },
+    {
+      "name": "W15 Galati",
+      "loc": "Galati",
+      "country": "ROU",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-06-22",
+      "end": "2026-06-28"
+    },
+    {
+      "name": "W15 Asuncion",
+      "loc": "Asuncion",
+      "country": "PAR",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Clay",
+      "start": "2026-06-22",
+      "end": "2026-06-28"
+    },
+    {
+      "name": "Magic Hotel Tours by FTT\t",
+      "loc": "Monastir",
+      "country": "TUN",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-06-22",
+      "end": "2026-06-28"
+    },
+    {
+      "name": "2025 Ma'anshan Open",
+      "loc": "Maanshan",
+      "country": "CHN",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
       "start": "2026-06-22",
       "end": "2026-06-28"
     },
@@ -5964,16 +5964,6 @@
       "end": "2026-07-05"
     },
     {
-      "name": "W15 Kursumlijska Banja ",
-      "loc": "KURSUMLIJSKA BANJA",
-      "country": "SRB",
-      "cat": "ITF",
-      "tier": "W15",
-      "surf": "Clay",
-      "start": "2026-06-29",
-      "end": "2026-07-05"
-    },
-    {
       "name": "W15 Kayseri",
       "loc": "Kayseri",
       "country": "TUR",
@@ -5984,12 +5974,12 @@
       "end": "2026-07-05"
     },
     {
-      "name": "Magic Hotel Tours by FTT\t",
-      "loc": "Monastir",
-      "country": "TUN",
+      "name": "W15 Kursumlijska Banja ",
+      "loc": "KURSUMLIJSKA BANJA",
+      "country": "SRB",
       "cat": "ITF",
       "tier": "W15",
-      "surf": "Hard",
+      "surf": "Clay",
       "start": "2026-06-29",
       "end": "2026-07-05"
     },
@@ -5997,6 +5987,16 @@
       "name": "2025 Ma'anshan Open",
       "loc": "Maanshan",
       "country": "CHN",
+      "cat": "ITF",
+      "tier": "W15",
+      "surf": "Hard",
+      "start": "2026-06-29",
+      "end": "2026-07-05"
+    },
+    {
+      "name": "Magic Hotel Tours by FTT\t",
+      "loc": "Monastir",
+      "country": "TUN",
       "cat": "ITF",
       "tier": "W15",
       "surf": "Hard",
